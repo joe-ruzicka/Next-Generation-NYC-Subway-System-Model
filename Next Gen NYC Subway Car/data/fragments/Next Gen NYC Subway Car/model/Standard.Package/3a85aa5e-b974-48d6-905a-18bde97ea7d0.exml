@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Door Control Subsystem" version="4">
+  <OBJECT>
+    <ID name="Door Control Subsystem" mc="Standard.Package" uid="3a85aa5e-b974-48d6-905a-18bde97ea7d0"/>
+    <PID name="Next Generation NYC Subway Car" mc="Standard.Package" uid="efdcf094-b00f-4c81-bce5-18dac0b6a81a"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Door Control Subsystem]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="a. Requirements" mc="Standard.Package" uid="e11e6368-4c75-411d-929c-93d78dd4382b"/>
+        <COMPID name="b. Structure" mc="Standard.Package" uid="78872164-c51a-40c6-a8bb-d3c926eeb753"/>
+        <COMPID name="c. Behavior" mc="Standard.Package" uid="b22ecf5a-cc80-475a-b401-296d31a12afd"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

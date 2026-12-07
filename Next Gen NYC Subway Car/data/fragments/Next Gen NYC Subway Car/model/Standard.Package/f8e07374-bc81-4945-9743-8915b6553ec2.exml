@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="c. Behavior" version="4">
+  <OBJECT>
+    <ID name="c. Behavior" mc="Standard.Package" uid="f8e07374-bc81-4945-9743-8915b6553ec2"/>
+    <PID name="Passenger Information Subsystem" mc="Standard.Package" uid="d2fe4719-bf7b-4982-aec3-1f835655888b"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[c. Behavior]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

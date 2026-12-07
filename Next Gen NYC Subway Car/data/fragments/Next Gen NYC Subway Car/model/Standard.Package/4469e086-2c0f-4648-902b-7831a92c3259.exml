@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="a. Requirements" version="4">
+  <OBJECT>
+    <ID name="a. Requirements" mc="Standard.Package" uid="4469e086-2c0f-4648-902b-7831a92c3259"/>
+    <PID name="Communication Subsystem" mc="Standard.Package" uid="12f3ca2f-16c3-4d99-8497-0ae4880fae88"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[a. Requirements]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Req: Communication Subsystem Functionality" mc="Standard.Class" uid="699bbf22-6845-4c92-a180-fd025a18aafa"/>
+        <COMPID name="Req: Communication Subsystem Reliability" mc="Standard.Class" uid="28f0bbb7-7bea-4de2-a3fe-2d5a01f0a416"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

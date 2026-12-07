@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Activity diagram" version="4">
+  <OBJECT>
+    <ID name="Activity diagram" mc="Standard.ActivityDiagram" uid="6733271e-5a18-4654-a9b9-c57639daf52d"/>
+    <PID name="Train Control Subsystem Initialization Activity" mc="Standard.Activity" uid="4f1d92b3-2f08-4086-83df-50145915d617"/>
+    <ATTRIBUTES>
+      <ATT name="IsVertical">false</ATT>
+      <ATT name="UiDataVersion">1</ATT>
+      <ATT name="UiData"><![CDATA[eJztVU1P4zAQ/StW7nXp91YKRSVBVUWWorK7Eic0iYdgcOzKdkvz74lpytKUdrMSWi57ijWeN/Nm5k3sn60zQVaoDVfy1GvRE4+cjfxZ/IiJJZwVJo/YfIGnntIpzRRDwRVdZoJCYvmK25xxSDVkFBm3SlMUmKG0Zu9+ko1LS7ixeCSDR6Xv3rKfeCP/WqsFapsTCVmRVECuljYEC8XdLxBLLNnIpRBec+Q3t4A96I3NBXo7tbQ/qmXLzzh/QxOlkW6wNfgFYBJgyLbJLtZ2jvc1s1wVIUokwbUN42nB8fXoDoGKQdhKjc1NNcfq1ijAIitoVFr23ZnIyllcd0Ay0IxWhkL6g06nPWhhowetb41uv9dtwDAeNpLeoN8ZMrjvtdnxxgsw9lKqZxlBjKJC4sZqLlNvtE1Lysb4zVevo4UpgVMZqGyhDLfFRA6ErhEqeOCCaXQRIm5cO8vPQUTE5ZOp736ehhqeCzoR5Kh3Vdg5psK39WEbvKHCRSi2Zyfgv1mdv0N9ufA4O6CIcEKj8e3F/O58HFxO5rOfV+HniKTGOr4f228BvZND978cvkoOP2bXn62DP/0Y9l5BWg6twnUqLaZusmWfWgceghdgFbQ6]]></ATT>
+      <ATT name="PreviewData"><![CDATA[data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAIAAAAmdTLBAAAAGElEQVR4nGP4TxlgGNU/qn9U/6j+EaofAB8cJiE1IQRUAAAAAElFTkSuQmCC]]></ATT>
+      <ATT name="JsStructure"></ATT>
+      <ATT name="Name"><![CDATA[Activity diagram]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="SysMLActivityDiagram" mc="Infrastructure.Stereotype" uid="374ff012-d57b-11e0-8ec9-0027103f347c"/>
+      </LINK>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="c9c6d765-56a3-478c-9f94-a517921ec80c"/>
+          <ATTRIBUTES>
+            <ATT name="Content"></ATT>
+            <ATT name="MimeType"></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

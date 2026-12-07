@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="a. Requirements" version="4">
+  <OBJECT>
+    <ID name="a. Requirements" mc="Standard.Package" uid="ebe19e15-ded6-4198-b77c-396bdba9e14d"/>
+    <PID name="Passenger Information Subsystem" mc="Standard.Package" uid="d2fe4719-bf7b-4982-aec3-1f835655888b"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[a. Requirements]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

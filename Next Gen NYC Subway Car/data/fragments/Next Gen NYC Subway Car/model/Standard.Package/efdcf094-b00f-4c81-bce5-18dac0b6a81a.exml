@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Next Generation NYC Subway Car" version="4">
+  <OBJECT>
+    <ID name="Next Generation NYC Subway Car" mc="Standard.Package" uid="efdcf094-b00f-4c81-bce5-18dac0b6a81a"/>
+    <PID name="Next Gen NYC Subway Car" mc="Standard.Project" uid="807d6aa4-3473-41da-bc21-9db8bdbda1e5"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Next Generation NYC Subway Car]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Next-Gen Subway Car" mc="Standard.Package" uid="d37114ae-c274-4c78-b685-a971e40beead"/>
+        <COMPID name="Communication Subsystem" mc="Standard.Package" uid="12f3ca2f-16c3-4d99-8497-0ae4880fae88"/>
+        <COMPID name="Train Control Subsystem" mc="Standard.Package" uid="bde61cec-a1a4-4adc-8d50-920ad0fff7c4"/>
+        <COMPID name="Braking Subsystem" mc="Standard.Package" uid="d8adb0af-9329-494a-836f-fac12d9d31c8"/>
+        <COMPID name="Passenger Information Subsystem" mc="Standard.Package" uid="d2fe4719-bf7b-4982-aec3-1f835655888b"/>
+        <COMPID name="HVAC Subsystem" mc="Standard.Package" uid="4c379d28-d039-4fd0-94f1-b2967a704126"/>
+        <COMPID name="Power Subsystem" mc="Standard.Package" uid="c797eb51-df84-4da5-ab03-13ca22b0156f"/>
+        <COMPID name="Door Control Subsystem" mc="Standard.Package" uid="3a85aa5e-b974-48d6-905a-18bde97ea7d0"/>
+        <COMPID name="Propulsion Subsystem" mc="Standard.Package" uid="8168f7f5-378d-43da-98fe-391e020ab003"/>
+        <COMPID name="Data Types" mc="Standard.Package" uid="c3f620df-2650-40e2-bdaf-2ebfacce6bc7"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

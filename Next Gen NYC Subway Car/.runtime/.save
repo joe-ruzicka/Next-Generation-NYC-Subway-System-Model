@@ -1,0 +1,24 @@
+#Mon Dec 07 14:32:59 EST 2026
+org.modelio.app.diagram.editor.OpenedDiagrams10='Subway Car Startup Sequence' {c491b699-7f46-4986-a791-cc2d9dbc8e81} Standard.SequenceDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams11='Next-Gen Subway Car System Internal Block diagram' {41609041-ac85-4cdd-852d-05357e5e2949} Standard.StaticDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams9='c. Behavior State diagram' {d5a6adf4-0ae8-49cc-b5ef-a854455c1558} Standard.StateMachineDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams12='Communication Subsystem Block diagram' {c028a3b2-f138-4b8f-ba64-80edddeac11c} Standard.StaticDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams13='Door Control Subsystem Structure' {89c58a12-f3e3-4c24-bd35-723256b8a88f} Standard.StaticDiagram
+org.modelio.app.module.propertytab.GModule\ [id\='SysMLArchitect',\ version\='5.4.00',\ type\='MODULE',\ definitionScope\='LOCAL',\ state\='MOUNTED']\ runtime\ module_SysMLPropertyPage.org.modelio.diagram.perspective.parentId=app.ui.ext_com.partstack.right
+org.modelio.app.diagram.editor.OpenedDiagrams14='Braking Subsystem Block diagram' {29b4f1af-f418-4532-9419-f76aaac80404} Standard.StaticDiagram
+org.modelio.app.module.propertytab.GModule\ [id\='SysMLArchitect',\ version\='5.4.00',\ type\='MODULE',\ definitionScope\='LOCAL',\ state\='MOUNTED']\ runtime\ module_SysMLPropertyPage.org.modelio.full.perspective.parentId=app.ui.ext_com.partstack.bottom
+org.modelio.app.diagram.editor.OpenedDiagrams15='Propulsion Subsystem Block diagram' {6d8954c0-9ac8-421b-ab93-940e38004152} Standard.StaticDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams16='Train Control Subsystem Block diagram' {50b76357-9e43-473d-94de-307b219092d5} Standard.StaticDiagram
+org.modelio.app.model.search.ui.SearchHistory1=display
+org.modelio.app.model.search.ui.SearchHistory2=activity
+org.modelio.app.module.propertytab.GModule\ [id\='SysMLArchitect',\ version\='5.4.00',\ type\='MODULE',\ definitionScope\='LOCAL',\ state\='MOUNTED']\ runtime\ module_SysMLPropertyPage.org.modelio.development.perspective.parentId=app.ui.ext_com.partstack.bottom
+org.modelio.app.diagram.editor.OpenedDiagrams0='b. Structure Block diagram' {e89c6327-3d55-481f-9c66-e29a3a328f59} Standard.StaticDiagram
+org.modelio.app.module.propertytab.GModule\ [id\='SysMLArchitect',\ version\='5.4.00',\ type\='MODULE',\ definitionScope\='LOCAL',\ state\='MOUNTED']\ runtime\ module_SysMLPropertyPage.org.modelio.app.ui.model.perspective.parentId=org.modelio.app.bottom.parts
+org.modelio.app.diagram.editor.OpenedDiagrams3='HVAC Subsystem Structure' {e2236416-b5ee-400a-9e7e-3523d6799184} Standard.StaticDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams4='c. Behavior Activity diagram' {28587add-5984-4998-84b3-5267cc45f19f} Standard.ActivityDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams1='Next-Gen Subway Car Requirements' {1332638d-cf56-4d73-9b7f-545a531f7da5} Standard.StaticDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams2='Communication Subsystem Internal Block diagram' {668a7bdc-0fbc-4da4-a637-c39107316fe4} Standard.StaticDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams7='Power Subsystem State diagram' {78ea5c65-7ff7-49bd-a756-e7d90fed4869} Standard.StateMachineDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams8='c. Behavior Usecase diagram' {bb9eabf7-17a4-4318-a103-af8c36fd7930} Standard.UseCaseDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams5='Activity diagram' {10010a1d-7efe-4874-8eb8-5b2df3823f1c} Standard.ActivityDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams6='Door Control Subsystem State diagram' {38a3f3fb-2128-446e-b635-3e3863b24858} Standard.StateMachineDiagram

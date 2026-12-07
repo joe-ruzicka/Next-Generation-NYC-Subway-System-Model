@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="a. Requirements" version="4">
+  <OBJECT>
+    <ID name="a. Requirements" mc="Standard.Package" uid="88092cc7-b024-4e33-bb32-5f06792f9f1f"/>
+    <PID name="Next-Gen Subway Car" mc="Standard.Package" uid="d37114ae-c274-4c78-b685-a971e40beead"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[a. Requirements]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Req: System Power Interface" mc="Standard.Class" uid="9671802d-6b0b-4c9a-9dfc-99adfdcbdf37"/>
+        <COMPID name="Req: System Communication Interface" mc="Standard.Class" uid="464630aa-4fdb-4243-bf3c-cb90001cced8"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Next-Gen Subway Car Requirements" mc="Standard.StaticDiagram" uid="1332638d-cf56-4d73-9b7f-545a531f7da5"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

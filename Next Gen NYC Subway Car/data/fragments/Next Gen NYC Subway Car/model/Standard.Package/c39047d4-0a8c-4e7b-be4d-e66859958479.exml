@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="b. Structure" version="4">
+  <OBJECT>
+    <ID name="b. Structure" mc="Standard.Package" uid="c39047d4-0a8c-4e7b-be4d-e66859958479"/>
+    <PID name="HVAC Subsystem" mc="Standard.Package" uid="4c379d28-d039-4fd0-94f1-b2967a704126"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[b. Structure]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="HVAC Subsystem" mc="Standard.Class" uid="1341c433-14e8-4b11-86b6-f263feeb1e7a"/>
+        <COMPID name="Air Compressor" mc="Standard.Class" uid="b5c75e19-0ebb-437a-9bd8-814994506ebc"/>
+        <COMPID name="Heating Unit" mc="Standard.Class" uid="d7138256-d5bd-4439-b2eb-e857c9a31725"/>
+        <COMPID name="Cooling Unit" mc="Standard.Class" uid="e8dc0690-bca0-4234-88ff-c37c7e96da8b"/>
+        <COMPID name="Thermostat" mc="Standard.Class" uid="c52cf64f-039f-42ed-9e58-516fb2125b2e"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="HVAC Subsystem Structure" mc="Standard.StaticDiagram" uid="e2236416-b5ee-400a-9e7e-3523d6799184"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

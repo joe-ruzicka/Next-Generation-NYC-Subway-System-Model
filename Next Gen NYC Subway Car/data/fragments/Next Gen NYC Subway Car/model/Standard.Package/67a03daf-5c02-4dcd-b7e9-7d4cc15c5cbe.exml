@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="a. Requirements" version="4">
+  <OBJECT>
+    <ID name="a. Requirements" mc="Standard.Package" uid="67a03daf-5c02-4dcd-b7e9-7d4cc15c5cbe"/>
+    <PID name="Power Subsystem" mc="Standard.Package" uid="c797eb51-df84-4da5-ab03-13ca22b0156f"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[a. Requirements]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Req: Power Subsystem Interface" mc="Standard.Class" uid="e6fcd200-73cc-478e-a707-b5e7f631eaee"/>
+        <COMPID name="Req: Regulated Low Voltage Power" mc="Standard.Class" uid="9dfac3cf-7158-4c0b-91b2-b655a14ccf9d"/>
+        <COMPID name="Req: Regulated High Voltage Power" mc="Standard.Class" uid="c072bb6e-2cc7-4f7f-8608-a2241a6e58e6"/>
+        <COMPID name="Req: Power Subsystem Automated Shutdown" mc="Standard.Class" uid="8bd5786d-23a2-45a0-b2af-9c731521ed9e"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Train Control Subsystem" version="4">
+  <OBJECT>
+    <ID name="Train Control Subsystem" mc="Standard.Package" uid="bde61cec-a1a4-4adc-8d50-920ad0fff7c4"/>
+    <PID name="next gen nyc subway car" mc="Standard.Package" uid="efdcf094-b00f-4c81-bce5-18dac0b6a81a"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Train Control Subsystem]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="a. Requirements" mc="Standard.Package" uid="d4a12870-c47e-46e0-8ab0-415ad7c8022d"/>
+        <COMPID name="b. Structure" mc="Standard.Package" uid="ccff3493-a1f8-4d42-93f6-bc16ac11386b"/>
+        <COMPID name="c. Behavior" mc="Standard.Package" uid="c6e52f6f-f83e-4479-9b14-19faf9e6607b"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

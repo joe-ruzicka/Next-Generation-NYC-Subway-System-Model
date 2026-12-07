@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="c. Behavior" version="4">
+  <OBJECT>
+    <ID name="c. Behavior" mc="Standard.Package" uid="96fab694-7b3c-419b-8486-989f3727a6ec"/>
+    <PID name="Next-Gen Subway Car" mc="Standard.Package" uid="d37114ae-c274-4c78-b685-a971e40beead"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[c. Behavior]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="Subway Car Startup" mc="Standard.Interaction" uid="bf89a7bb-5f8d-4b51-969c-022fffda330a"/>
+        <COMPID name="Subway Train State Diagram" mc="Standard.StateMachine" uid="2cfc731b-8c56-4a3f-a9d0-afd0f373058d"/>
+      </COMP>
+      <COMP relation="OwnedElement">
+        <COMPID name="Authorized MTA Employee" mc="Standard.Actor" uid="65e92ccb-e132-4b1e-b72b-f7dd3e714794"/>
+        <COMPID name="Subway Train Operator" mc="Standard.Actor" uid="c5422606-9130-4a1b-8dd8-d7c69d220b74"/>
+        <COMPID name="Train Maintenance Staff" mc="Standard.Actor" uid="d1d0ae92-3596-4037-9f74-a8458d5ccc95"/>
+        <COMPID name="Power On" mc="Standard.UseCase" uid="15ad9b38-1e2e-4a7c-9432-ff71848b7e26"/>
+        <COMPID name="Power Off" mc="Standard.UseCase" uid="b1607a0f-05bd-4417-8236-016cc5a9f9df"/>
+        <COMPID name="Initialize Power Subsystem" mc="Standard.UseCase" uid="59f6167d-7acf-4601-854b-b8489750e95c"/>
+        <COMPID name="Notify Dispatcher" mc="Standard.UseCase" uid="c1294c10-7429-4ecb-9aed-d2cae562f359"/>
+        <COMPID name="Verify Train Readiness" mc="Standard.UseCase" uid="faf17f5c-7509-430e-afbe-b71f09aad55e"/>
+        <COMPID name="Initialize Communications" mc="Standard.UseCase" uid="fcf94ca9-a99c-4635-9b07-f7cbbc68c87e"/>
+        <COMPID name="Initialize Passenger Information System" mc="Standard.UseCase" uid="29254c4f-bc86-4841-a6ee-b23035a56cf5"/>
+        <COMPID name="Initialize Train Control Subsystem" mc="Standard.UseCase" uid="c15617d5-11cc-477f-8396-e2455acfb351"/>
+        <COMPID name="Shut down Power Subsystem" mc="Standard.UseCase" uid="2137467c-f807-4571-8849-9a9d9ac7343f"/>
+        <COMPID name="Override Train Controls" mc="Standard.UseCase" uid="fa0f674a-5850-496e-a42c-33b3b1d9ba06"/>
+        <COMPID name="Operate Autonomously across B-Division" mc="Standard.UseCase" uid="1fe8bb3a-6bdd-434c-a80f-7c3b7ea54d74"/>
+        <COMPID name="Verify Train Readiness" mc="Standard.UseCase" uid="aec0b29a-4729-4684-b82d-f3430af9fa74"/>
+        <COMPID name="Verify Access to Cab" mc="Standard.UseCase" uid="e3a8db33-f46c-4003-9bd5-bd05dac90259"/>
+        <COMPID name="Unlock Manual Controls" mc="Standard.UseCase" uid="ee9bf06c-58f0-4596-8047-5647972a6877"/>
+        <COMPID name="Notify Dispatcher" mc="Standard.UseCase" uid="02adaed0-e326-492f-a08f-52de9e7d2acb"/>
+        <COMPID name="Confirm Service Pattern" mc="Standard.UseCase" uid="1212ba53-0bc4-45ff-b6e0-50a025db7eac"/>
+        <COMPID name="Commence Operation" mc="Standard.UseCase" uid="e1ff45b0-ddf6-4bb0-9365-c9029431fbcc"/>
+        <COMPID name="Program Service Pattern" mc="Standard.UseCase" uid="154f4f5f-7002-4455-8f0d-c02a5525159f"/>
+        <COMPID name="Notify Dispatcher" mc="Standard.UseCase" uid="286ddbe6-88c3-4aaa-9b0d-c66dd6746576"/>
+        <COMPID name="Dispatcher Team" mc="Standard.Actor" uid="e57d0673-3923-4553-af19-ef9c389bfeb3"/>
+        <COMPID name="Verify Safe Location to Power Off" mc="Standard.UseCase" uid="ea9e0adf-9345-4830-ac08-184ff0f6c24f"/>
+        <COMPID name="Provide Accurate Travel Information" mc="Standard.UseCase" uid="c88eec7d-22b9-4994-9a03-65ac1ff82b99"/>
+        <COMPID name="Verify Train Rediness" mc="Standard.UseCase" uid="d83c4060-ada6-4584-bfbc-46633528199d"/>
+        <COMPID name="Confirm service pattern information" mc="Standard.UseCase" uid="f60eb841-a70e-43d5-85c3-3ac0fcce4121"/>
+        <COMPID name="Start Automated Digital Signage Updates" mc="Standard.UseCase" uid="4e71ab96-4dba-4113-84b4-91b580b8c5e5"/>
+        <COMPID name="Start Automated Station Stop Announcements" mc="Standard.UseCase" uid="005f8a02-7362-4482-9e32-29a47e44b69b"/>
+        <COMPID name="ACT Diagrams" mc="Standard.Package" uid="78ad889d-c9fe-4a74-b244-6c531cc4badd"/>
+        <COMPID name="Passenger" mc="Standard.Actor" uid="851b41a7-ae25-48a1-836b-5045e8b6c835"/>
+        <COMPID name="Enter Train" mc="Standard.UseCase" uid="7f1465c2-4da2-47f1-9bc2-794ba2464443"/>
+        <COMPID name="Exit Train" mc="Standard.UseCase" uid="f5e83a98-89cb-48dd-b8c9-953142dfff53"/>
+        <COMPID name="Open Doors when station stop" mc="Standard.UseCase" uid="339b2279-fdea-4344-a234-ec8922301b10"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="c. Behavior Usecase diagram" mc="Standard.UseCaseDiagram" uid="bb9eabf7-17a4-4318-a103-af8c36fd7930"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

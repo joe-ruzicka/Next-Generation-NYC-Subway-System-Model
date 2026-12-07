@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Train Control Subsystem Initialization Activity" version="4">
+  <OBJECT>
+    <ID name="Train Control Subsystem Initialization Activity" mc="Standard.Activity" uid="4f1d92b3-2f08-4086-83df-50145915d617"/>
+    <PID name="ACT Diagrams" mc="Standard.Package" uid="78ad889d-c9fe-4a74-b244-6c531cc4badd"/>
+    <ATTRIBUTES>
+      <ATT name="IsSingleExecution">false</ATT>
+      <ATT name="IsReadOnly">false</ATT>
+      <ATT name="IsReentrant">false</ATT>
+      <ATT name="Name"><![CDATA[Train Control Subsystem Initialization Activity]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedCollaboration">
+        <OBJECT>
+          <ID name="locals" mc="Standard.Collaboration" uid="fa72c4eb-df31-407f-b8d0-af8aeedc895d"/>
+          <ATTRIBUTES>
+            <ATT name="IsConcurrent">false</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[locals]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES></DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Activity diagram" mc="Standard.ActivityDiagram" uid="6733271e-5a18-4654-a9b9-c57639daf52d"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

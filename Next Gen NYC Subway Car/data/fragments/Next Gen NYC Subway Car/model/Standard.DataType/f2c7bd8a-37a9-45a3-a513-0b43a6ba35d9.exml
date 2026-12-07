@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Compressed Air" version="4">
+  <OBJECT>
+    <ID name="Compressed Air" mc="Standard.DataType" uid="f2c7bd8a-37a9-45a3-a513-0b43a6ba35d9"/>
+    <PID name="Data Types" mc="Standard.Package" uid="c3f620df-2650-40e2-bdaf-2ebfacce6bc7"/>
+    <ATTRIBUTES>
+      <ATT name="IsElementary">true</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Compressed Air]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

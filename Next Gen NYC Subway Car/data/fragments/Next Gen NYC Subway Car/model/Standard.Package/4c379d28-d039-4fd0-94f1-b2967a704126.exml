@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="HVAC Subsystem" version="4">
+  <OBJECT>
+    <ID name="HVAC Subsystem" mc="Standard.Package" uid="4c379d28-d039-4fd0-94f1-b2967a704126"/>
+    <PID name="Next Generation NYC Subway Car" mc="Standard.Package" uid="efdcf094-b00f-4c81-bce5-18dac0b6a81a"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[HVAC Subsystem]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="a. Requirements" mc="Standard.Package" uid="3ac02f2f-3bdd-45d8-8543-b9ec91c7bf1a"/>
+        <COMPID name="b. Structure" mc="Standard.Package" uid="c39047d4-0a8c-4e7b-be4d-e66859958479"/>
+        <COMPID name="c. Behavior" mc="Standard.Package" uid="9f5044c4-d330-4fed-8fd1-0352bc9b8ce1"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

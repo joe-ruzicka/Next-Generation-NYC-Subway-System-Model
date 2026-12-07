@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="b. Structure" version="4">
+  <OBJECT>
+    <ID name="b. Structure" mc="Standard.Package" uid="ccff3493-a1f8-4d42-93f6-bc16ac11386b"/>
+    <PID name="Train Control Subsystem" mc="Standard.Package" uid="bde61cec-a1a4-4adc-8d50-920ad0fff7c4"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[b. Structure]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Accelerometer" mc="Standard.Class" uid="e4b5cf5d-764f-4d59-b9d8-b423ca8ffda9"/>
+        <COMPID name="Location Sensor" mc="Standard.Class" uid="a8526500-c591-41cb-a74e-620ff4262ff9"/>
+        <COMPID name="Automated Brake Controller" mc="Standard.Class" uid="bff3f375-a990-40b9-975f-e3c9b5826bea"/>
+        <COMPID name="Automated Propulsion Controller" mc="Standard.Class" uid="6e5429b8-3003-48be-8e9e-0b7084b4f6a3"/>
+        <COMPID name="Train Sensors" mc="Standard.Class" uid="0a1f2477-86ec-4e46-a809-db7f2d44554c"/>
+        <COMPID name="Spedometer" mc="Standard.Class" uid="e3c684a3-b42e-43df-b5bb-a0a85f611f2c"/>
+        <COMPID name="Gyroscope" mc="Standard.Class" uid="dad42509-8fca-4c92-847b-f37227002fd2"/>
+        <COMPID name="Automated Controller" mc="Standard.Class" uid="e8e38597-c3ac-4ae1-8eac-0e78875ee2e8"/>
+        <COMPID name="Operator (Manual) Control Interface" mc="Standard.Class" uid="02e0dd38-d4d2-489c-a8c8-cee290b75310"/>
+        <COMPID name="Manual Override Switch" mc="Standard.Class" uid="91eb64e7-645b-4f06-bde3-2ee8d1aef8c8"/>
+        <COMPID name="Authorized User Verification" mc="Standard.Class" uid="8fe7e727-302f-4634-9aa6-8b4b83a9c0e7"/>
+        <COMPID name="Train Information Display" mc="Standard.Class" uid="9aedb675-7fba-4325-9c33-1957235af142"/>
+        <COMPID name="Acceleration Lever" mc="Standard.Class" uid="e448f1b6-d614-4e3a-92b7-72a97e77a2bc"/>
+        <COMPID name="Brake Lever" mc="Standard.Class" uid="4c95d711-5537-4d4c-9365-637306f5f83d"/>
+        <COMPID name="Train Control Subsystem" mc="Standard.Class" uid="568a0e21-058b-4bb1-b043-cae13bf091be"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

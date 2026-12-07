@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="c. Behavior" version="4">
+  <OBJECT>
+    <ID name="c. Behavior" mc="Standard.Package" uid="8e8ecab7-7a7d-47f3-8ed5-4cef948151fc"/>
+    <PID name="Power Subsystem" mc="Standard.Package" uid="c797eb51-df84-4da5-ab03-13ca22b0156f"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[c. Behavior]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="State Machine" mc="Standard.StateMachine" uid="f1d5b468-04cb-4391-b68f-7f1798ea2ab8"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="b. Structure" version="4">
+  <OBJECT>
+    <ID name="b. Structure" mc="Standard.Package" uid="7b78ece6-51a9-456f-a08d-0b19b8bc4004"/>
+    <PID name="Communication Subsystem" mc="Standard.Package" uid="12f3ca2f-16c3-4d99-8497-0ae4880fae88"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[b. Structure]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Communication Subsystem" mc="Standard.Class" uid="115bb2d3-7d8b-47fa-bcad-5ee493147dda"/>
+        <COMPID name="CBTC Signals" mc="Standard.Class" uid="a11aa13c-d4b0-4f0a-9f76-565edf31662e"/>
+        <COMPID name="MTA Employee Radio" mc="Standard.Class" uid="87a174ea-947b-4d12-8cd1-d20ee3e2ab80"/>
+        <COMPID name="Signal Processor" mc="Standard.Class" uid="1cbf80be-47cb-45a2-8f5c-e19a0343d6b3"/>
+        <COMPID name="Radio Transmitter CBTC" mc="Standard.Class" uid="9093350b-03f3-49b6-8480-1066807cd586"/>
+        <COMPID name="Radio Receiver CBTC" mc="Standard.Class" uid="fddfe892-d9c0-4628-9894-7fc12e252f34"/>
+        <COMPID name="Radio Transmitter Employee" mc="Standard.Class" uid="55111fb2-f321-4e97-8af6-4cf62579702c"/>
+        <COMPID name="Radio Receiver Employee" mc="Standard.Class" uid="22854709-8cbe-4a68-b074-c6ad4de55371"/>
+        <COMPID name="CBTC Signal Encoder" mc="Standard.Class" uid="210a24cd-665d-4a63-916e-d3e77d74a6ed"/>
+        <COMPID name="CBTC Signal Decoder" mc="Standard.Class" uid="19975a8c-943a-47b9-8a3a-d80a79b028e0"/>
+        <COMPID name="Employee Radio Encoder" mc="Standard.Class" uid="768e62c2-ee10-4c5c-8eed-7e4d08727a8f"/>
+        <COMPID name="Employee Radio Decoder" mc="Standard.Class" uid="f3a568fa-2a42-4f85-a7b6-79f184a5bc63"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

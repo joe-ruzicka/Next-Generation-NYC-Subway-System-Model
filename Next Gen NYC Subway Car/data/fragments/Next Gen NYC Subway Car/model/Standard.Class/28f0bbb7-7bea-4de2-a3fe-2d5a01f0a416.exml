@@ -1,0 +1,110 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Req: Employee Radio Functionality" version="4">
+  <OBJECT>
+    <ID name="Req: Employee Radio Functionality" mc="Standard.Class" uid="28f0bbb7-7bea-4de2-a3fe-2d5a01f0a416"/>
+    <PID name="a. Requirements" mc="Standard.Package" uid="4469e086-2c0f-4648-902b-7831a92c3259"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Req: Employee Radio Functionality]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Block" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19c9-0000-000000000000"/>
+      </LINK>
+      <COMP relation="DependsOnDependency">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="5d92d57f-cedd-48c0-9cd3-156c18a11635"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <ID name="Req: System Communication Interface" mc="Standard.Class" uid="464630aa-4fdb-4243-bf3c-cb90001cced8"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="trace" mc="Infrastructure.Stereotype" uid="01280500-0000-0b37-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="42b8f450-1af9-4130-933b-6d547b171f7e"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="Employee Voice Data for Train Announcement" mc="Standard.Port" uid="a003c7e2-c760-4aba-b8ac-dc95012b91d8"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+            <COMP relation="DependsOnDependency">
+              <OBJECT>
+                <ID name="" mc="Infrastructure.Dependency" uid="65ede072-0444-437b-81a6-ca6f6d4c7eae"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES>
+                  <LINK relation="DependsOn">
+                    <REFOBJ>
+                      <ID name="Encoded Employee Radio Data" mc="Standard.Port" uid="97958ec4-f755-478a-a7d0-5fc98d36dcf1"/>
+                    </REFOBJ>
+                  </LINK>
+                  <LINK relation="Extension">
+                    <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+                  </LINK>
+                </DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="Test Plan" mc="Infrastructure.Note" uid="06294b63-becd-4960-9ff8-a826073cbce8"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Verification Method: Analysis, Test
+Verification Criteria: The Next-Gen Subway Car can transmit and receive CBTC and Employee Radio signals with minimal loss at 
+
+Test Approach: When Subway Car is powered on, transmit an Employee Radio signal, then test the same transmission to the 
+Special Test Equipment: Two Radio Transmitters/Receivers tuned to the frequencies of the CBTC and Employee Radio. ]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"><![CDATA[Test Plan]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="summary" mc="Infrastructure.NoteType" uid="00000000-0000-3e84-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="bc8b0c77-5bb3-4c14-a2a2-24fbfc93af35"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[The Communications Subsystem shall be able to transmit Employee Radio Signals to both the radio transmitter as well as the internal train announcement system.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

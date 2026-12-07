@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="a. Requirements" version="4">
+  <OBJECT>
+    <ID name="a. Requirements" mc="Standard.Package" uid="d4a12870-c47e-46e0-8ab0-415ad7c8022d"/>
+    <PID name="Propulsion Subsystem" mc="Standard.Package" uid="bde61cec-a1a4-4adc-8d50-920ad0fff7c4"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[a. Requirements]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

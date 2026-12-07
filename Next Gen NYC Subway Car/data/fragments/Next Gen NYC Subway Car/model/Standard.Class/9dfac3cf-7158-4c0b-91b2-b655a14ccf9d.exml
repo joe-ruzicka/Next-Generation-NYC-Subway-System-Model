@@ -1,0 +1,107 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Req: Regulated Low Voltage Power" version="4">
+  <OBJECT>
+    <ID name="Req: Regulated Low Voltage Power" mc="Standard.Class" uid="9dfac3cf-7158-4c0b-91b2-b655a14ccf9d"/>
+    <PID name="a. Requirements" mc="Standard.Package" uid="67a03daf-5c02-4dcd-b7e9-7d4cc15c5cbe"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Req: Regulated Low Voltage Power]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Block" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19c9-0000-000000000000"/>
+      </LINK>
+      <COMP relation="DependsOnDependency">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="1fa65b1c-ffca-4260-b08d-8856c6ba38c7"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <ID name="Req: Power Subsystem Interface" mc="Standard.Class" uid="e6fcd200-73cc-478e-a707-b5e7f631eaee"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="trace" mc="Infrastructure.Stereotype" uid="01280500-0000-0b37-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="ad27b77c-456a-4e25-9fae-70246c7209c3"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="Regulated Low-Voltage (Communications)" mc="Standard.Port" uid="7fc00b86-2184-4e95-a00d-b5b388967771"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="6522c94e-09ea-4648-a108-64509902d1e4"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="Regulated Low-Voltage (Train Control)" mc="Standard.Port" uid="465bd399-6a4d-4d70-8275-8c54fb0b2d47"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="aef9d57e-45f2-4a61-a630-80b680a49292"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[The Power Subsystem shall step down the 625 VDC to a regulated low DC voltage (12 V) distributed across several channels for the low-voltage subsystems.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Test Plan" mc="Infrastructure.Note" uid="89c9bf20-bd2b-4154-baa9-79b2a746141f"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Verification Method: Test
+Verification Criteria: The Low Voltage outputs need to provide a stable 12 VDC power under load while the Power Subsystem is connected to external 625 VDC.
+Test approach: Use several dynamic loads to stress the 12 VDC outputs and continuously monitor voltage drops across the low voltage outputs. The nominal 625 VDC will be set to randomly vary between 600 VDC and 625 VDC as that is the general real operating range of the 3rd rail.
+Special test equipment: 625 V variable power supply, several volt meters (one for high voltage, several others for low voltage readings)]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"><![CDATA[Test Plan]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="summary" mc="Infrastructure.NoteType" uid="00000000-0000-3e84-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

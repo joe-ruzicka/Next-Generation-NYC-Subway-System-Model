@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="ACT Diagrams" version="4">
+  <OBJECT>
+    <ID name="ACT Diagrams" mc="Standard.Package" uid="78ad889d-c9fe-4a74-b244-6c531cc4badd"/>
+    <PID name="c. Behavior" mc="Standard.Package" uid="96fab694-7b3c-419b-8486-989f3727a6ec"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[ACT Diagrams]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="Power On Activity" mc="Standard.Activity" uid="d3b07f50-d1e0-4dc4-b3e1-68f0718ed9ec"/>
+        <COMPID name="Passenger Information Subsystem Initialization Activity" mc="Standard.Activity" uid="88d140a2-3baf-4093-b19b-204086259752"/>
+        <COMPID name="Communications Subsystem Initialization" mc="Standard.Activity" uid="5f333973-aba1-4b46-b6e4-412630540309"/>
+        <COMPID name="Train Control Subsystem Initialization Activity" mc="Standard.Activity" uid="4f1d92b3-2f08-4086-83df-50145915d617"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

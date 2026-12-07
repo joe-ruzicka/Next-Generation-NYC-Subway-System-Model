@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="b. Structure" version="4">
+  <OBJECT>
+    <ID name="b. Structure" mc="Standard.Package" uid="78872164-c51a-40c6-a8bb-d3c926eeb753"/>
+    <PID name="Door Control Subsystem" mc="Standard.Package" uid="3a85aa5e-b974-48d6-905a-18bde97ea7d0"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[b. Structure]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Door Control Subsystem" mc="Standard.Class" uid="a2329148-ebea-437a-974b-6532a8c887fd"/>
+        <COMPID name="Obstruction Sensor" mc="Standard.Class" uid="e206d8b1-7a33-4335-a81e-58b03da3688f"/>
+        <COMPID name="Door Sliding Motor" mc="Standard.Class" uid="44be1f5d-06b4-489e-b2d8-6f086e37061e"/>
+        <COMPID name="Door Control Computer" mc="Standard.Class" uid="0609e24b-f724-4a9b-8a52-c7b1e3821e9c"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Door Control Subsystem Structure" mc="Standard.StaticDiagram" uid="89c58a12-f3e3-4c24-bd35-723256b8a88f"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

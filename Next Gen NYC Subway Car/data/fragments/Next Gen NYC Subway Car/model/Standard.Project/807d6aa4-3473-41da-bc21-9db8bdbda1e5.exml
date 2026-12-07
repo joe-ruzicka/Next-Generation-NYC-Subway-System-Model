@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Next Gen NYC Subway Car" version="4">
+  <OBJECT>
+    <ID name="Next Gen NYC Subway Car" mc="Standard.Project" uid="807d6aa4-3473-41da-bc21-9db8bdbda1e5"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[Next Gen NYC Subway Car]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="next gen nyc subway car" mc="Standard.Package" uid="efdcf094-b00f-4c81-bce5-18dac0b6a81a"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="Next Gen NYC Subway Car" mc="Infrastructure.DiagramSet" uid="4faca3dc-ed06-4631-a8ae-28793278ff21"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

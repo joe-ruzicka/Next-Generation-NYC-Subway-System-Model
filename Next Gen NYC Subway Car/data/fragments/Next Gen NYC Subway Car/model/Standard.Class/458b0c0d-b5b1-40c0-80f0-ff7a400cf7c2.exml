@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Large Subway Bullet Sign (Front/Back of Train)" version="4">
+  <OBJECT>
+    <ID name="Large Subway Bullet Sign (Front/Back of Train)" mc="Standard.Class" uid="458b0c0d-b5b1-40c0-80f0-ff7a400cf7c2"/>
+    <PID name="b. Structure" mc="Standard.Package" uid="b36212de-2c11-45c8-a3d4-39ccb4ddaf10"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Large Subway Bullet Sign (Front/Back of Train)]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Block" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19c9-0000-000000000000"/>
+      </LINK>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

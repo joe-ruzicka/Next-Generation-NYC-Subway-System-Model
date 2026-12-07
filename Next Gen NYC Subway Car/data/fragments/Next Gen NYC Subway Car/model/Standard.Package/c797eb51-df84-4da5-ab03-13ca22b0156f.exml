@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Power Subsystem" version="4">
+  <OBJECT>
+    <ID name="Power Subsystem" mc="Standard.Package" uid="c797eb51-df84-4da5-ab03-13ca22b0156f"/>
+    <PID name="next gen nyc subway car" mc="Standard.Package" uid="efdcf094-b00f-4c81-bce5-18dac0b6a81a"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Power Subsystem]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="a. Requirements" mc="Standard.Package" uid="67a03daf-5c02-4dcd-b7e9-7d4cc15c5cbe"/>
+        <COMPID name="b. Structure" mc="Standard.Package" uid="bb2b4ccc-8d4f-45dd-8899-0fad7c3ed3f4"/>
+        <COMPID name="c. Behavior" mc="Standard.Package" uid="8e8ecab7-7a7d-47f3-8ed5-4cef948151fc"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

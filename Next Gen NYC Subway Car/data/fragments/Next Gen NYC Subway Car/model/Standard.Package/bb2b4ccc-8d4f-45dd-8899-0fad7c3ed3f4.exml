@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="b. Structure" version="4">
+  <OBJECT>
+    <ID name="b. Structure" mc="Standard.Package" uid="bb2b4ccc-8d4f-45dd-8899-0fad7c3ed3f4"/>
+    <PID name="Power Subsystem" mc="Standard.Package" uid="c797eb51-df84-4da5-ab03-13ca22b0156f"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[b. Structure]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Power Subsystem" mc="Standard.Class" uid="a503fc5b-d16d-413a-b45d-19a487315f69"/>
+        <COMPID name="Power Control" mc="Standard.Class" uid="4aa5b180-9302-41dc-959d-79b5c28e05a3"/>
+        <COMPID name="3rd Rail Power" mc="Standard.Class" uid="4aac2b0d-d81b-4f41-b812-f6fcfd985c39"/>
+        <COMPID name="Battery-3rd Rail Voltage Comparator" mc="Standard.Class" uid="3d035668-3ae0-4c80-94bc-c3a37523d969"/>
+        <COMPID name="Power Processing" mc="Standard.Class" uid="a06f0559-68a2-421a-a109-4cad2544975b"/>
+        <COMPID name="Backup Battery" mc="Standard.Class" uid="98efb105-eb59-40f1-a284-1b3bb2eed73c"/>
+        <COMPID name="High Voltage Regulator" mc="Standard.Class" uid="79408917-c2ea-420b-a8c7-d3abfbd4345d"/>
+        <COMPID name="Low Voltage Regulator" mc="Standard.Class" uid="512cc1d3-b3db-454f-babd-ea26413df610"/>
+        <COMPID name="Employee Radio Handset" mc="Standard.Class" uid="51d2c06b-a20a-4503-9bdd-96c17e3394a5"/>
+        <COMPID name="Short Circuit Detection" mc="Standard.Class" uid="ec8721ba-2323-4c42-b7c1-4bc206d9d435"/>
+        <COMPID name="Power Source Selector" mc="Standard.Class" uid="1a8b3f8b-0cad-4a24-bbb0-6e44f65f58d2"/>
+        <COMPID name="Battery Charge/Discharge Controller" mc="Standard.Class" uid="0dd8aaf7-61f3-49cf-8f15-cd3b4e20e3a6"/>
+        <COMPID name="Input Voltage Checker" mc="Standard.Class" uid="84813f0d-c85e-435c-894e-e9d4592bbad3"/>
+        <COMPID name="3rd Rail Voltage Source" mc="Standard.Class" uid="1bcaea8e-0568-4ae2-b471-3837e7ce7ce3"/>
+        <COMPID name="Battery Health Sensor" mc="Standard.Class" uid="ad65f33f-db89-472c-a3fc-a58657f1a5fd"/>
+        <COMPID name="Battery Current Draw Regulator" mc="Standard.Class" uid="d05b93b6-ddb2-4148-849e-1e0065485e5a"/>
+        <COMPID name="CBTC Failure Detector" mc="Standard.Class" uid="da7790b7-c541-4d12-baa6-488f9cf203ce"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

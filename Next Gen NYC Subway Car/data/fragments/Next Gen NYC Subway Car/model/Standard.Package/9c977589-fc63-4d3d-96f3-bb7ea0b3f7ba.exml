@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="c. Behavior" version="4">
+  <OBJECT>
+    <ID name="c. Behavior" mc="Standard.Package" uid="9c977589-fc63-4d3d-96f3-bb7ea0b3f7ba"/>
+    <PID name="Propulsion Subsystem" mc="Standard.Package" uid="8168f7f5-378d-43da-98fe-391e020ab003"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[c. Behavior]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

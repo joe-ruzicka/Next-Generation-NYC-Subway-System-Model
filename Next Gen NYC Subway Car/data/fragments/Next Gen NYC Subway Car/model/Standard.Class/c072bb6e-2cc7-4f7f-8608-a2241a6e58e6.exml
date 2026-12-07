@@ -1,0 +1,107 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Req: Regulated High Voltage Power" version="4">
+  <OBJECT>
+    <ID name="Req: Regulated High Voltage Power" mc="Standard.Class" uid="c072bb6e-2cc7-4f7f-8608-a2241a6e58e6"/>
+    <PID name="a. Requirements" mc="Standard.Package" uid="67a03daf-5c02-4dcd-b7e9-7d4cc15c5cbe"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Req: Regulated High Voltage Power]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Block" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19c9-0000-000000000000"/>
+      </LINK>
+      <COMP relation="DependsOnDependency">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="ebb5ba14-8f00-4d52-8358-f85b2fca4939"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <ID name="Req: Power Subsystem Interface" mc="Standard.Class" uid="e6fcd200-73cc-478e-a707-b5e7f631eaee"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="trace" mc="Infrastructure.Stereotype" uid="01280500-0000-0b37-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="7a045f9b-2d73-4da1-984e-94b33bb9ba49"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="Braking High Voltage" mc="Standard.Port" uid="95c8f45a-32b2-4cfc-8f02-f1063ad07dcd"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="00c5aa8f-a07d-410b-95bf-52832ac8009a"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="HVAC High Voltage" mc="Standard.Port" uid="37908724-27d0-4a91-94a4-666525e2fe1a"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="5189f110-fe23-4959-b82a-9c9f3fdd6c79"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[The Next-Gen NYC Subway Car shall regulate the 625 VDC to a regulated high voltage.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Test Plan" mc="Infrastructure.Note" uid="194761f5-abd3-4790-b4dd-e55d206c2b20"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Verification Method: Test
+Verification Criteria: The regulated high-voltage output needs to be under variable load and maintain a stable voltage within acceptable limits
+Test approach: Demonstrate subway car operation with 625 VDC input power. The nominal 625 VDC will be set to vary randomly between 600 VDC and 625 VDC as that is the general real operating range of the 3rd rail.
+Special test equipment: 625 V variable power supply, several high-voltage volt meters]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"><![CDATA[Test Plan]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="summary" mc="Infrastructure.NoteType" uid="00000000-0000-3e84-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

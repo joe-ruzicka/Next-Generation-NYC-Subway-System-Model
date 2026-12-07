@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="High Voltage (625 VDC)" version="4">
+  <OBJECT>
+    <ID name="High Voltage (625 VDC)" mc="Standard.DataType" uid="f605a659-f85a-4404-abf8-1c17ea87fb4e"/>
+    <PID name="Data Types" mc="Standard.Package" uid="c3f620df-2650-40e2-bdaf-2ebfacce6bc7"/>
+    <ATTRIBUTES>
+      <ATT name="IsElementary">true</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[High Voltage (625 VDC)]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

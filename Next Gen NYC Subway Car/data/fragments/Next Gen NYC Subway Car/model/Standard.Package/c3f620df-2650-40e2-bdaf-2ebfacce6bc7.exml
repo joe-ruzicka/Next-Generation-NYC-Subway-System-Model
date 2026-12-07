@@ -1,0 +1,36 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Data Types" version="4">
+  <OBJECT>
+    <ID name="Data Types" mc="Standard.Package" uid="c3f620df-2650-40e2-bdaf-2ebfacce6bc7"/>
+    <PID name="Next Generation NYC Subway Car" mc="Standard.Package" uid="efdcf094-b00f-4c81-bce5-18dac0b6a81a"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Data Types]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="System Status" mc="Standard.DataType" uid="f79aecd9-86ab-405f-8fa2-b773ad80e0ca"/>
+        <COMPID name="Low Voltage (12 VDC)" mc="Standard.DataType" uid="8bdbd72d-80b2-4f9f-aa05-dfae0a313af0"/>
+        <COMPID name="High Voltage (625 VDC)" mc="Standard.DataType" uid="f605a659-f85a-4404-abf8-1c17ea87fb4e"/>
+        <COMPID name="Encoded CBTC Signal" mc="Standard.DataType" uid="2b33bb23-3daf-4466-b8dc-2d4fd8a674b2"/>
+        <COMPID name="Decoded CBTC Signal" mc="Standard.DataType" uid="82f29bba-57b9-41ea-ab2c-e6e80d9006b4"/>
+        <COMPID name="Raw Voltage (625 VDC)" mc="Standard.DataType" uid="e3e1d3cf-2c6d-4a69-b336-cd5c21f9682f"/>
+        <COMPID name="Brake Control Signal" mc="Standard.DataType" uid="8c5e57e8-e337-4d00-a78c-19b3bbe1c368"/>
+        <COMPID name="Location Information" mc="Standard.DataType" uid="e52b8e9f-dead-4992-a05c-985cd76c2ecd"/>
+        <COMPID name="Encoded Employee Radio Signal" mc="Standard.DataType" uid="bd1d4c71-1254-42d9-9808-93d5e8c5ee02"/>
+        <COMPID name="Decoded Employee Radio Signal" mc="Standard.DataType" uid="5dc8227e-2be7-4545-b87e-137ad3639d90"/>
+        <COMPID name="Compressed Air" mc="Standard.DataType" uid="f2c7bd8a-37a9-45a3-a513-0b43a6ba35d9"/>
+        <COMPID name="Train State" mc="Standard.DataType" uid="92ad58d9-f780-4728-a582-c32c9d7f29ef"/>
+        <COMPID name="Override Signal" mc="Standard.DataType" uid="4c5de921-8b30-404d-bfbc-b7930dbe17a8"/>
+        <COMPID name="Propulsion Control" mc="Standard.DataType" uid="c3c584ba-47f1-4b58-93c9-e37957dfd3d8"/>
+        <COMPID name="Test Status" mc="Standard.DataType" uid="a764c991-bf8b-4fa5-9727-5ef0456e966a"/>
+        <COMPID name="Electrical Speaker Signal" mc="Standard.DataType" uid="8b39a8ef-499e-4907-ac50-40908b4b7c25"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

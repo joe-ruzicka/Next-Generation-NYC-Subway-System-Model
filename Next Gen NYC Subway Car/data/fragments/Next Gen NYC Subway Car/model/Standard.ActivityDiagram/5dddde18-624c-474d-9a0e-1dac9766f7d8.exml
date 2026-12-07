@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Activity diagram" version="4">
+  <OBJECT>
+    <ID name="Activity diagram" mc="Standard.ActivityDiagram" uid="5dddde18-624c-474d-9a0e-1dac9766f7d8"/>
+    <PID name="Passenger Information Subsystem Initialization Activity" mc="Standard.Activity" uid="88d140a2-3baf-4093-b19b-204086259752"/>
+    <ATTRIBUTES>
+      <ATT name="IsVertical">false</ATT>
+      <ATT name="UiDataVersion">2</ATT>
+      <ATT name="UiData"><![CDATA[eJztVVFv2jAQ/iuW3zHQMWillIomFULNSkW3SXuqjviauXNsZBtK/v3sEroSBsukan1ZXmKd/d19d/edHV2sC0lWaKzQ6px2WYeSi2E0nT9i5ojg3kSJKxd4TrXJWaE5SqHZspAMMidWwpVcQG6gYMiF04ahxAKVs3v742JUWZKNhZICHrW5f4neocPo1ugFGlcSBYUPKqHUS5eAA7/3FeQSKzZqKSVtD6P2FrAHvXOlRLqTy8nvctnys+G8ZZk2yDbYBvxisBlw5NtgV2s3w4eGUW68iwpJcO2S+cRzfF6GRaznIF0tx/Ymm2N5G5TgkHsatZJ9CiayCpZQHVAcDGe1ppCP3H/YPW31T3pZqzfo8dYZdLDV5ZCdDfr9hwE/PV54CdZdK/2kUpijrJG4c0aonA63YUlVmKj9fOpoYlriRMW6WGgrnO/IAdcNXMXfheQGg4dU2FDO6ncQkQr1wzY/fpknBp48nRRKNLsq/HBMhS/jwzd4y2Tw4Kdnx+G/GZ2/Q7278AQ/oIhkzNLRt6vZ/eUovh7Ppl9ukrcRSYNxfN22XwJ6JYfefzm8lxw+T2/fWgd/uhj2XkFWNa3GdaIc5qGzVZ26Bx6Cn9I7txA=]]></ATT>
+      <ATT name="PreviewData"><![CDATA[data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAIAAAAmdTLBAAAAGElEQVR4nGP4TxlgGNU/qn9U/6j+EaofAB8cJiE1IQRUAAAAAElFTkSuQmCC]]></ATT>
+      <ATT name="JsStructure"></ATT>
+      <ATT name="Name"><![CDATA[Activity diagram]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

@@ -1,0 +1,75 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Req: CBTC Functionality" version="4">
+  <OBJECT>
+    <ID name="Req: CBTC Functionality" mc="Standard.Class" uid="699bbf22-6845-4c92-a180-fd025a18aafa"/>
+    <PID name="a. Requirements" mc="Standard.Package" uid="4469e086-2c0f-4648-902b-7831a92c3259"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Req: CBTC Functionality]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Block" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19c9-0000-000000000000"/>
+      </LINK>
+      <COMP relation="DependsOnDependency">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="32ad6746-9036-4b15-b868-28d9fd6fcb4b"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <ID name="Req: System Communication Interface" mc="Standard.Class" uid="464630aa-4fdb-4243-bf3c-cb90001cced8"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="trace" mc="Infrastructure.Stereotype" uid="01280500-0000-0b37-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="Test Plan" mc="Infrastructure.Note" uid="95802387-81a9-4ec3-9917-ba2c2ac77910"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Verification Method: Test, Analysis
+Verification Criteria: The Next-Gen Subway Car can transmit and receive CBTC and Employee Radio signals without the two signal interfering each other.
+
+Test Approach: Prior to When Subway Car is powered on, observe periodic transmissions from CBTC and have a factory employee operate the employee radio as if it were in regular use. Note any and all interferences, if any.
+
+Special Test Equipment: Two Radio Transmitters/Receivers tuned to the frequencies of the CBTC and Employee Radio. ]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"><![CDATA[Test Plan]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="summary" mc="Infrastructure.NoteType" uid="00000000-0000-3e84-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="616cfc91-456e-403e-b62d-3cfb938f41d5"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[The Communications Subsystem shall broadcast and receive multiple radio signals at the same time without interference.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

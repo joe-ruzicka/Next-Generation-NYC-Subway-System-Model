@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="b. Structure" version="4">
+  <OBJECT>
+    <ID name="b. Structure" mc="Standard.Package" uid="3902203d-58d9-4b5c-9b98-f7efa6322b52"/>
+    <PID name="Next-Gen Subway Car" mc="Standard.Package" uid="d37114ae-c274-4c78-b685-a971e40beead"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[b. Structure]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Next-Gen Subway Car System" mc="Standard.Class" uid="cb7c1c47-be2c-4097-8bb5-b73ab08644b8"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="b. Structure Block diagram" mc="Standard.StaticDiagram" uid="e89c6327-3d55-481f-9c66-e29a3a328f59"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

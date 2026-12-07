@@ -1,0 +1,90 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Req: Power Subsystem Interface" version="4">
+  <OBJECT>
+    <ID name="Req: Power Subsystem Interface" mc="Standard.Class" uid="e6fcd200-73cc-478e-a707-b5e7f631eaee"/>
+    <PID name="a. Requirements" mc="Standard.Package" uid="67a03daf-5c02-4dcd-b7e9-7d4cc15c5cbe"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Req: Power Subsystem Interface]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Block" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19c9-0000-000000000000"/>
+      </LINK>
+      <COMP relation="DependsOnDependency">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="c745e2b2-373f-4816-b5a2-c5e20b9bdce4"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <ID name="Req: System Power Interface" mc="Standard.Class" uid="9671802d-6b0b-4c9a-9dfc-99adfdcbdf37"/>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="trace" mc="Infrastructure.Stereotype" uid="01280500-0000-0b37-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="6785587b-d7cc-42ea-8b8a-bc676682d8e6"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="" mc="Standard.BindableInstance" uid="9c5c6c7c-e21b-4731-8338-3e4eec0a7ba0"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="171cf999-39f3-4462-b8d2-05a74d4b68b3"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[The Power Subsystem shall take in the raw 625 VDC from the 3rd rail and output regulated high and low voltages to power other subsystems.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Test Plan" mc="Infrastructure.Note" uid="39ccd09c-e2a5-4e94-b3f7-6d4542cbbaef"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Verification Method: Test and Demonstration
+Verification Criteria: The Power Subsystem can successfully power all subsystems, showing normal operation of all components.
+Test approach: Demonstrate normal subway car operation with other 
+Special test equipment: Section of standard gauge track with 3rd rail set up following the NYC Subway's specifications; also need several Volt meters to show stable voltages provided to all subsystems.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"><![CDATA[Test Plan]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="summary" mc="Infrastructure.NoteType" uid="00000000-0000-3e84-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

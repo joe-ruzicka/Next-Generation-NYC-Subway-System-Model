@@ -1,0 +1,126 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Req: System Communication Interface" version="4">
+  <OBJECT>
+    <ID name="Req: System Communication Interface" mc="Standard.Class" uid="464630aa-4fdb-4243-bf3c-cb90001cced8"/>
+    <PID name="a. Requirements" mc="Standard.Package" uid="88092cc7-b024-4e33-bb32-5f06792f9f1f"/>
+    <ATTRIBUTES>
+      <ATT name="IsActive">false</ATT>
+      <ATT name="IsMain">false</ATT>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Req: System Communication Interface]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Extension">
+        <FOREIGNID name="Block" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19c9-0000-000000000000"/>
+      </LINK>
+      <COMP relation="DependsOnDependency">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="10ba5eee-4c1e-4732-8f1b-a4ca9fe3e2e0"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="CBTC Broadcast Antenna" mc="Standard.Port" uid="1ab9b6cd-ae53-4bc8-93fb-6ae35d073fd1"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="b619f83c-099e-4b5a-844a-2ebb2b57dd43"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="CBTC Receive" mc="Standard.Port" uid="22518116-ab3b-4a2c-9d7d-b682d4baa47f"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="aa8bdc07-119d-44c3-bc3a-63ee78ec144c"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="Employee Radio Broadcast Antenna" mc="Standard.Port" uid="db0f5f87-6bc7-4dec-8f12-d399d104235f"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Dependency" uid="4d7df04d-79b5-4727-9f2a-5783cead049e"/>
+          <ATTRIBUTES>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="DependsOn">
+              <REFOBJ>
+                <ID name="Employee Radio Receive" mc="Standard.Port" uid="6cb10ac9-d3a7-4595-9d26-1756f1821169"/>
+              </REFOBJ>
+            </LINK>
+            <LINK relation="Extension">
+              <FOREIGNID name="Allocate" mc="Infrastructure.Stereotype" uid="00bc42a4-0000-19b2-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="ce105210-a2b3-4efc-a758-8163095a3fc6"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[The Next-Gen NYC Subway Car shall have an input and output interface for CBTC and Employee Radio signals.]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="Test Plan" mc="Infrastructure.Note" uid="f62da8a5-2b52-42f2-bed0-ba95993f82fd"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[Verification Method: Test, Demonstration
+Verification Criteria: The Next-Gen Subway Car can transmit and receive radio signals on the CBTC and the Employee Radio frequencies
+Test Approach: When Subway Car is powered on, observe periodic transmissions from CBTC and have a factory employee operate the employee radio as if it were in regular use. Additionally, use transmitters to see if signals are received and behavior of train changes (i.e. brakes activating when receiving a Red signal)
+Special Test Equipment: Two Radio Transmitters/Receivers tuned to the frequencies of the CBTC and Employee Radio. ]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"><![CDATA[Test Plan]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="summary" mc="Infrastructure.NoteType" uid="00000000-0000-3e84-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="b. Structure" version="4">
+  <OBJECT>
+    <ID name="b. Structure" mc="Standard.Package" uid="b36212de-2c11-45c8-a3d4-39ccb4ddaf10"/>
+    <PID name="Passenger Information Subsystem" mc="Standard.Package" uid="d2fe4719-bf7b-4982-aec3-1f835655888b"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[b. Structure]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Passenger Information Subsystem" mc="Standard.Class" uid="b43bf242-b7bb-4656-9036-a0d3c39e201d"/>
+        <COMPID name="Exterior Signage" mc="Standard.Class" uid="33d2da8f-1925-4f6f-ab41-a72688e986e3"/>
+        <COMPID name="Large Subway Bullet Sign (Front/Back of Train)" mc="Standard.Class" uid="458b0c0d-b5b1-40c0-80f0-ff7a400cf7c2"/>
+        <COMPID name="Extended Route Info Sign (Sides of Train)" mc="Standard.Class" uid="26642113-75c8-452e-8094-b56b090fd9eb"/>
+        <COMPID name="Interior Information" mc="Standard.Class" uid="49f910eb-069d-4bbd-a587-1afc22768fa8"/>
+        <COMPID name="Information Controller Computer" mc="Standard.Class" uid="62b02f66-42d7-43f0-ac45-18db5c314f76"/>
+        <COMPID name="Small Additional Info Sign (Front/Back of Train)" mc="Standard.Class" uid="78fbde5c-fc76-4df3-a284-6da927932d3f"/>
+        <COMPID name="Current Route &amp; Station State Tracker" mc="Standard.Class" uid="2e35cdd1-1cf1-4ac1-9dc8-dddbde23cef4"/>
+        <COMPID name="Voice Announcements Bank" mc="Standard.Class" uid="d92a1304-d0b4-4e3a-ad40-82e5be6652fb"/>
+        <COMPID name="Current/Next Station Tracker Sign" mc="Standard.Class" uid="65832574-9879-4e0f-bdd5-d0c239c493e4"/>
+        <COMPID name="Detailed Route Information Sign (Bullet, Termini, &quot;via ____&quot;)" mc="Standard.Class" uid="5ef81e97-9f9a-47e1-ae1a-5944defb7a0d"/>
+        <COMPID name="Voice Announcements Speaker" mc="Standard.Class" uid="2524ddb3-e61c-4da1-81a8-4c28b3f644f7"/>
+        <COMPID name="Route Selection Operator Interface" mc="Standard.Class" uid="1f820e60-99bf-4bc4-8f50-d33c9522a3cb"/>
+        <COMPID name="Voice Announcement Speaker" mc="Standard.Class" uid="07a4d5a4-578d-4ea3-b28a-815e5b8928b2"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
